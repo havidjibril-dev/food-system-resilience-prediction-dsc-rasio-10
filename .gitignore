@@ -1,0 +1,10 @@
+data/*
+!data/README.md
+submission.csv
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.venv/
+venv/

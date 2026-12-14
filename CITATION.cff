@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Food System Resilience Prediction: DSC RASIO 10.0 (Preliminary Round Solution, Finalist)"
+type: software
+authors:
+  - family-names: "Pamenan"
+    given-names: "Havid Jibril"
+    orcid: "https://orcid.org/0009-0004-3033-8368"
+  - family-names: "Dahlan"
+    given-names: "Nasya Putri Raudhah"
+repository-code: "https://github.com/havidjibril-dev/food-system-resilience-prediction-dsc-rasio-10"
+license: MIT
+version: "1.0"
+date-released: "2026-12-14"
+keywords:
+  - "DSC RASIO 10.0"
+  - "Data Science Competition RASIO 10.0"
+  - "Food System Resilience Prediction"
+  - "Food System Resilience Index"
+  - "Padjadjaran Statistics Olympiad"
+  - "Kaggle"
+  - "spatio-temporal forecasting"
+  - "graph convolutional network"
+  - "ensemble"
+  - "residual correction"
+abstract: "Preliminary round solution of team SAYA MASIH SANGGUP (026DSC2026) for Food System Resilience Prediction, the Data Science Competition RASIO 10.0 at Padjadjaran Statistics Olympiad 10.0, which advanced the team as a Finalist with a preliminary score of 91.0837. The 2026 Food System Resilience Index of 358 Southeast Asian regions is predicted by a nine-model spatio-temporal ensemble (classical models, SpatialGCN variants and BGNN) blended with SLSQP weights and refined by a nested walk-forward residual correction."
